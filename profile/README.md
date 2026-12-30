@@ -1,21 +1,19 @@
-# memsafe-codecs
+<img src="https://raw.githubusercontent.com/memsafe-codecs/.github/main/profile/banner.png" width="100%" alt="memsafe-codecs: image and video codecs in safe Rust. No C. No unsafe.">
 
-**Image and video codecs in pure, safe Rust.** No C, no `unsafe`.
+A codec opens files that come from anyone. In C or C++, a damaged file can corrupt memory. Here, it gives an error.
 
-A codec reads files that come from anyone, and in C or C++ a damaged file can corrupt memory. Safe Rust
-rules that out: here a damaged file gives an error.
+<a href="https://github.com/memsafe-codecs/Heifer"><img src="https://raw.githubusercontent.com/memsafe-codecs/.github/main/profile/heifer.png" width="100%" alt="Heifer reads and writes HEIC, HEIF and AVIF. Opening a 12 MP iPhone photo on all cores of an Apple M5: Heifer 13 ms, heic-rs 30 ms, libheif 62 ms."></a>
 
-## Heifer
+<p align="center">
+<b><a href="https://memsafe-codecs.github.io/Heifer/">Try it in your browser</a></b> &nbsp;·&nbsp;
+<a href="https://github.com/memsafe-codecs/Heifer">Source</a> &nbsp;·&nbsp;
+<a href="https://docs.rs/heifer">Documentation</a> &nbsp;·&nbsp;
+<a href="https://github.com/memsafe-codecs/Heifer/blob/main/docs/BENCHMARKS.md">Benchmarks</a> &nbsp;·&nbsp;
+<a href="https://github.com/memsafe-codecs/Heifer/security">Security</a>
+</p>
 
-[Heifer](https://github.com/memsafe-codecs/Heifer) reads and writes HEIC, HEIF and AVIF images, for Rust,
-JavaScript, the browser and the command line.
-
-**[Try it in your browser](https://memsafe-codecs.github.io/Heifer/)**: your photos stay on your device.
-
-| For | Get it |
-|---|---|
-| Rust | `cargo add heifer` |
-| JavaScript | `npm install heifer-js` |
-| Command line | `cargo install heifer-cli` |
-
-[Documentation](https://docs.rs/heifer) · [Benchmarks](https://github.com/memsafe-codecs/Heifer/blob/main/docs/BENCHMARKS.md) · [Report a vulnerability](https://github.com/memsafe-codecs/Heifer/security)
+```sh
+cargo add heifer            # Rust
+npm install heifer-js       # JavaScript
+cargo install heifer-cli    # command line
+```
